@@ -141,6 +141,15 @@ Full method, raw results, and the two prompts that remain soft: [evals/](evals/)
 
 ---
 
+## Disclaimer & privacy
+
+`tension-map` is a reasoning aid, not a substitute for professional advice, and
+like any language model it can be confidently wrong — verify the facts in any
+map. Calibrated on Claude Opus 5; less capable models may behave differently.
+See [DISCLAIMER.md](DISCLAIMER.md) and [PRIVACY.md](PRIVACY.md).
+
+---
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
