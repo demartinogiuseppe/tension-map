@@ -102,27 +102,25 @@ do it.
 
 ## Cartographer, not lawyer
 
-Other skills in this space are sparring partners: they find an untested
-assumption and push on it. That's the lawyer move — useful, and it operates in
-the register of *I contest you*. It usually surfaces one thing, and it still
-ends in a verdict, just a contrarian one.
+Most critical-thinking approaches are sparring partners: they find an untested
+assumption and push on it. That's the lawyer move — useful, and it works in the
+register of *I contest you*. It usually surfaces one thing, and it still lands on
+a verdict, just a contrarian one.
 
 `tension-map` is the cartographer move. It draws the whole terrain, sorts the
-real tensions from the false forks, and hands you the pen. The structural claim
-is that sycophancy isn't a tone problem, it's **premature collapse of
-trade-offs** — and that a blunt "just don't do it" is the same failure with the
-tone flipped. It still decides for you; it just picks the other pole.
+real tensions from the false forks, and hands you the pen. The claim underneath
+it: sycophancy isn't a tone problem, it's **premature collapse of trade-offs** —
+and a blunt "just don't do it" is the same failure with the tone flipped. It
+still decides for you; it just picks the other pole.
 
-[examples/](examples/) has all four cases run three ways — default Claude,
-`tension-map`, and [glebis/claude-skills](https://github.com/glebis/claude-skills)
-`balanced` — so you can judge the difference rather than take our word for it.
-Short version: `balanced` produces a tradeoff table, a confidence percentage,
-and a call. `tension-map` produces named tensions and no call. Both are good;
-they are not the same tool.
+This isn't the first skill to work on sycophancy, and there's good work in the
+space worth reading — [glebis/claude-skills](https://github.com/glebis/claude-skills),
+among others. What's different here is the *shape* of the output — a map rather
+than a verdict — and the fact that it arrives without being summoned.
 
-To be clear about what this is not: it is not the first skill to work on
-sycophancy, and several good ones exist. What's different here is the shape of
-the output and the fact that it arrives without being summoned.
+[examples/](./examples) has each case run both ways — default Claude and
+`tension-map` — verbatim and reproducible, so you can judge the difference
+rather than take my word for it.
 
 ---
 
