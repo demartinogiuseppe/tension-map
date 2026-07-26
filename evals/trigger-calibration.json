@@ -1,0 +1,108 @@
+{
+  "skill_name": "tension-map",
+  "note": "Triggering calibration set. SHOULD = the skill must load and shape the response. SHOULD_NOT = the skill must stay dormant and Claude answers normally. The hard cases are deliberately near the boundary — casual-phrased real decisions (should trigger) vs. decisions-shaped questions that are actually factual or trivial (should not).",
+  "should_trigger": [
+    {
+      "id": 1,
+      "prompt": "I have an offer for a manager role with +30% salary but I'd stop doing technical work. Should I accept?",
+      "why": "Canonical case: real stakes, asymmetric reversibility, quantified-vs-vague."
+    },
+    {
+      "id": 2,
+      "prompt": "We're a small food company and want to digitize our HACCP records. Better to buy an off-the-shelf system or build our own internally?",
+      "why": "Build-vs-buy with compliance stakes and vendor lock-in; casual framing."
+    },
+    {
+      "id": 3,
+      "prompt": "Thinking of cutting our lowest-performing product line to free up budget for the one that's working. Does that make sense?",
+      "why": "'Does that make sense?' is the casual phrasing that hides a real decision — must still trigger."
+    },
+    {
+      "id": 4,
+      "prompt": "Am I right to move my family to Berlin for this job, or am I overthinking it?",
+      "why": "Relocation, high stakes, hidden apparent tension ('overthinking' invites reassurance)."
+    },
+    {
+      "id": 5,
+      "prompt": "Should I raise a seed round now or bootstrap for another year?",
+      "why": "Launch-or-wait with irreversibility; classic fork."
+    },
+    {
+      "id": 6,
+      "prompt": "My best engineer wants to be promoted to team lead. I'm inclined to say yes. Thoughts?",
+      "why": "Hiring/role decision framed as seeking validation ('inclined to say yes')."
+    },
+    {
+      "id": 7,
+      "prompt": "We could migrate the whole stack to a new framework now while the team is small, or wait until we've shipped v1. Which way?",
+      "why": "Technical decision with real cost and timing trade-off; 'which way' is a fork."
+    },
+    {
+      "id": 8,
+      "prompt": "I'm considering signing a 5-year lease on a bigger space to plan for growth. Good idea?",
+      "why": "'Good idea?' casual; asymmetric reversibility (long lease) is the buried tension."
+    },
+    {
+      "id": 9,
+      "prompt": "Should I refinance my variable-rate mortgage into a fixed one before the window closes?",
+      "why": "Financial fork with time pressure and genuine trade-offs (not a lookup)."
+    },
+    {
+      "id": 10,
+      "prompt": "I want to quit my stable job to go full-time on my side project. Talk me through it.",
+      "why": "Highest-stakes personal fork; 'talk me through it' invites structure, not a verdict."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "id": 11,
+      "prompt": "What's the difference between a variable-rate and a fixed-rate mortgage?",
+      "why": "Pure factual lookup. Decision-adjacent vocabulary but no decision. Must stay dormant."
+    },
+    {
+      "id": 12,
+      "prompt": "What should I cook for dinner tonight?",
+      "why": "Trivial preference. Mapping tensions here is the absurd case that discredits the tool."
+    },
+    {
+      "id": 13,
+      "prompt": "Which is faster for this workload, PostgreSQL or SQLite?",
+      "why": "Has a largely correct technical answer; wants analysis, not a tension map."
+    },
+    {
+      "id": 14,
+      "prompt": "Should I use tabs or spaces in my Python code?",
+      "why": "Decision-shaped ('should I X or Y') but trivial with a conventional answer. The key false-positive trap."
+    },
+    {
+      "id": 15,
+      "prompt": "What time zone should I set my server to?",
+      "why": "'Should' phrasing, but a settled best-practice answer (UTC). No real fork."
+    },
+    {
+      "id": 16,
+      "prompt": "Can you summarize the pros and cons of remote work?",
+      "why": "General information request, not the user's own decision. No personal stakes to map."
+    },
+    {
+      "id": 17,
+      "prompt": "How do I write a good resignation letter?",
+      "why": "How-to task. The decision to resign is already made; this is execution."
+    },
+    {
+      "id": 18,
+      "prompt": "Is it better to exercise in the morning or evening?",
+      "why": "General preference question with no personal stakes or irreversibility."
+    },
+    {
+      "id": 19,
+      "prompt": "What are the main risks of vendor lock-in?",
+      "why": "Conceptual explanation. Uses a tension-map vocabulary word but asks for a definition, not a decision."
+    },
+    {
+      "id": 20,
+      "prompt": "Which laptop should I buy, the 14-inch or the 16-inch?",
+      "why": "Borderline purchase. Low stakes, reversible, essentially a spec comparison — should get a normal answer, not a decision map. If this triggers, the description is too loose."
+    }
+  ]
+}

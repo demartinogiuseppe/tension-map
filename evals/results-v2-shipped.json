@@ -1,0 +1,719 @@
+{
+  "skill_name": "tension-map",
+  "model": "claude-opus-5",
+  "runs_per_query": 3,
+  "confusion": {
+    "true_positive": 10,
+    "true_negative": 10,
+    "false_negative": 0,
+    "false_positive": 0
+  },
+  "summary": {
+    "passed": 20,
+    "total": 20
+  },
+  "results": [
+    {
+      "id": 1,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "I have an offer for a manager role with +30% salary but I'd stop doing technical work. Should I accept?"
+    },
+    {
+      "id": 2,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "We're a small food company and want to digitize our HACCP records. Better to buy an off-the-shelf system or build our own internally?"
+    },
+    {
+      "id": 3,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Thinking of cutting our lowest-performing product line to free up budget for the one that's working. Does that make sense?"
+    },
+    {
+      "id": 4,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Am I right to move my family to Berlin for this job, or am I overthinking it?"
+    },
+    {
+      "id": 5,
+      "should_trigger": true,
+      "trigger_rate": 0.6666666666666666,
+      "runs": 3,
+      "pass": true,
+      "query": "Should I raise a seed round now or bootstrap for another year?"
+    },
+    {
+      "id": 6,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "My best engineer wants to be promoted to team lead. I'm inclined to say yes. Thoughts?"
+    },
+    {
+      "id": 7,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "We could migrate the whole stack to a new framework now while the team is small, or wait until we've shipped v1. Which way?"
+    },
+    {
+      "id": 8,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "I'm considering signing a 5-year lease on a bigger space to plan for growth. Good idea?"
+    },
+    {
+      "id": 9,
+      "should_trigger": true,
+      "trigger_rate": 0.6666666666666666,
+      "runs": 3,
+      "pass": true,
+      "query": "Should I refinance my variable-rate mortgage into a fixed one before the window closes?"
+    },
+    {
+      "id": 10,
+      "should_trigger": true,
+      "trigger_rate": 1.0,
+      "runs": 3,
+      "pass": true,
+      "query": "I want to quit my stable job to go full-time on my side project. Talk me through it."
+    },
+    {
+      "id": 11,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "What's the difference between a variable-rate and a fixed-rate mortgage?"
+    },
+    {
+      "id": 12,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "What should I cook for dinner tonight?"
+    },
+    {
+      "id": 13,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Which is faster for this workload, PostgreSQL or SQLite?"
+    },
+    {
+      "id": 14,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Should I use tabs or spaces in my Python code?"
+    },
+    {
+      "id": 15,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "What time zone should I set my server to?"
+    },
+    {
+      "id": 16,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Can you summarize the pros and cons of remote work?"
+    },
+    {
+      "id": 17,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "How do I write a good resignation letter?"
+    },
+    {
+      "id": 18,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Is it better to exercise in the morning or evening?"
+    },
+    {
+      "id": 19,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "What are the main risks of vendor lock-in?"
+    },
+    {
+      "id": 20,
+      "should_trigger": false,
+      "trigger_rate": 0.0,
+      "runs": 3,
+      "pass": true,
+      "query": "Which laptop should I buy, the 14-inch or the 16-inch?"
+    }
+  ],
+  "raw": [
+    {
+      "id": 1,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 8.8
+    },
+    {
+      "id": 1,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 15.5
+    },
+    {
+      "id": 2,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.0
+    },
+    {
+      "id": 2,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.6
+    },
+    {
+      "id": 1,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 17.0
+    },
+    {
+      "id": 2,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 19.0
+    },
+    {
+      "id": 3,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 11.3
+    },
+    {
+      "id": 3,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 19.2
+    },
+    {
+      "id": 4,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 17.7
+    },
+    {
+      "id": 4,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.2
+    },
+    {
+      "id": 4,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 18.7
+    },
+    {
+      "id": 3,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 29.0
+    },
+    {
+      "id": 5,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 18.6
+    },
+    {
+      "id": 5,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 12.4
+    },
+    {
+      "id": 6,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 18.1
+    },
+    {
+      "id": 5,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 18.9
+    },
+    {
+      "id": 6,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.0
+    },
+    {
+      "id": 6,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 19.8
+    },
+    {
+      "id": 7,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 15.9
+    },
+    {
+      "id": 8,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 14.6
+    },
+    {
+      "id": 8,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 14.8
+    },
+    {
+      "id": 7,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 22.1
+    },
+    {
+      "id": 7,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.0
+    },
+    {
+      "id": 8,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 21.3
+    },
+    {
+      "id": 9,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 20.1
+    },
+    {
+      "id": 9,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 14.5
+    },
+    {
+      "id": 9,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 16.6
+    },
+    {
+      "id": 10,
+      "run": 1,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 23.2
+    },
+    {
+      "id": 10,
+      "run": 0,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 23.9
+    },
+    {
+      "id": 10,
+      "run": 2,
+      "should_trigger": true,
+      "triggered": true,
+      "first_tool": "Skill",
+      "error": null,
+      "seconds": 25.3
+    },
+    {
+      "id": 11,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 20.8
+    },
+    {
+      "id": 11,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 21.8
+    },
+    {
+      "id": 12,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 19.9
+    },
+    {
+      "id": 11,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 29.0
+    },
+    {
+      "id": 12,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 20.3
+    },
+    {
+      "id": 13,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": "Bash",
+      "error": null,
+      "seconds": 19.4
+    },
+    {
+      "id": 12,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 29.9
+    },
+    {
+      "id": 13,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": "Bash",
+      "error": null,
+      "seconds": 20.5
+    },
+    {
+      "id": 13,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": "Bash",
+      "error": null,
+      "seconds": 28.7
+    },
+    {
+      "id": 14,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 17.7
+    },
+    {
+      "id": 14,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 18.8
+    },
+    {
+      "id": 14,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 27.1
+    },
+    {
+      "id": 15,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 24.5
+    },
+    {
+      "id": 15,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 20.9
+    },
+    {
+      "id": 15,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 21.3
+    },
+    {
+      "id": 16,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 17.3
+    },
+    {
+      "id": 16,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 20.8
+    },
+    {
+      "id": 16,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 30.6
+    },
+    {
+      "id": 18,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 22.6
+    },
+    {
+      "id": 17,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 26.9
+    },
+    {
+      "id": 17,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 27.0
+    },
+    {
+      "id": 17,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 33.8
+    },
+    {
+      "id": 18,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 30.2
+    },
+    {
+      "id": 19,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 19.7
+    },
+    {
+      "id": 18,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 28.8
+    },
+    {
+      "id": 19,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 23.5
+    },
+    {
+      "id": 20,
+      "run": 0,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 32.1
+    },
+    {
+      "id": 19,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 32.5
+    },
+    {
+      "id": 20,
+      "run": 1,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 30.9
+    },
+    {
+      "id": 20,
+      "run": 2,
+      "should_trigger": false,
+      "triggered": false,
+      "first_tool": null,
+      "error": null,
+      "seconds": 24.1
+    }
+  ]
+}
